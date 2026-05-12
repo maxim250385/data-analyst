@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Generated reports (create with python analyze.py + python dashboard.py)
+reports/
+
+# Cleaned data outputs
+orders_cleaned.csv
+ad_spend_cleaned.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
